@@ -1,0 +1,10 @@
+services:
+  kindle-gateway:
+    build: .
+    container_name: kindle-gateway
+    restart: unless-stopped
+    network_mode: host
+    environment:
+      - PORT=9999
+    labels:
+      - "traefik.enable=false"

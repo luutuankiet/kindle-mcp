@@ -1,0 +1,32 @@
+# Device configs and credentials
+kosettings_backup/
+koreader-src/
+koreader-emu.tar.xz
+koreader-ppw3-backup.tar.gz
+config.lua
+*.pem
+*.key
+authorized_keys
+api_key.lua
+
+# KOReader emulator (downloaded binary)
+lib/
+bin/
+share/
+
+# Docker emulator (abandoned approach)
+docker/
+
+# Node
+node_modules/
+dist/
+*.js.map
+package-lock.json
+
+# OS
+.DS_Store
+*.swp
+*.swo
+
+# GSD-Lite artifacts (project-local, not for GitHub)
+gsd-lite/
