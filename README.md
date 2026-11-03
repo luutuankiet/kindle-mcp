@@ -1,5 +1,7 @@
 # kindle-mcp
 
+> **Archived.** This HTTP-server version of the bridge is superseded. The current bridge, the gateway and every plugin now live in [luutuankiet/koreader-ppw3](https://github.com/luutuankiet/koreader-ppw3).
+
 An MCP (Model Context Protocol) bridge that gives AI agents direct access to Kindle e-readers over WiFi. Develop, deploy, and manage KOReader plugins without touching the device.
 
 ## What This Does
